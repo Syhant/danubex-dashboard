@@ -1,0 +1,35 @@
+﻿{
+  "apps": [
+    {
+      "name": "danubex-backend",
+      "cwd": "D:/danubex-dashboard/backend",
+      "script": "server.js",
+      "interpreter": "node",
+      "env": {
+        "PORT": "3002",
+        "HOST": "0.0.0.0",
+        "NODE_ENV": "development",
+        "LANG": "tr_TR.UTF-8",
+        "LC_ALL": "tr_TR.UTF-8"
+      },
+      "autorestart": true,
+      "max_memory_restart": "512M"
+    },
+    {
+      "name": "danubex-frontend",
+      "cwd": "D:/danubex-dashboard/frontend", 
+      "script": "cmd.exe",
+      "args": ["/c", "npm", "run", "dev"],
+      "interpreter": "none",
+      "env": {
+        "NODE_ENV": "development",
+        "FORCE_COLOR": "1",
+        "LANG": "tr_TR.UTF-8",
+        "LC_ALL": "tr_TR.UTF-8"
+      },
+      "windowsHide": true,
+      "autorestart": true,
+      "max_memory_restart": "512M"
+    }
+  ]
+}
